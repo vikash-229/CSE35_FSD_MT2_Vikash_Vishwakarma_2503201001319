@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Goods",
+  "description": "Full-stack responsive shopping cart storefront with a React frontend and Express REST API backed by DummyJSON products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
